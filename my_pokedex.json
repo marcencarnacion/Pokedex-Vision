@@ -1,0 +1,212 @@
+[
+    {
+        "object": "bottle",
+        "pokemon": "Vaporeon",
+        "shiny": false,
+        "rarity": "Common",
+        "stats": {
+            "HP": 71,
+            "Attack": 22,
+            "Defense": 92,
+            "Sp. Atk": 60,
+            "Sp. Def": 61,
+            "Speed": 99
+        },
+        "time": "2026-05-24 01:42:52"
+    },
+    {
+        "object": "bottle",
+        "pokemon": "Horsea",
+        "shiny": false,
+        "rarity": "Common",
+        "stats": {
+            "HP": 97,
+            "Attack": 32,
+            "Defense": 62,
+            "Sp. Atk": 47,
+            "Sp. Def": 62,
+            "Speed": 61
+        },
+        "time": "2026-05-24 01:42:55"
+    },
+    {
+        "object": "banana",
+        "pokemon": "Mankey",
+        "shiny": false,
+        "rarity": "Common",
+        "stats": {
+            "HP": 84,
+            "Attack": 42,
+            "Defense": 55,
+            "Sp. Atk": 83,
+            "Sp. Def": 84,
+            "Speed": 27
+        },
+        "time": "2026-05-24 01:43:34"
+    },
+    {
+        "object": "cup",
+        "pokemon": "Psyduck",
+        "shiny": true,
+        "rarity": "Uncommon",
+        "stats": {
+            "HP": 56,
+            "Attack": 99,
+            "Defense": 48,
+            "Sp. Atk": 37,
+            "Sp. Def": 92,
+            "Speed": 39
+        },
+        "time": "2026-05-24 03:26:35"
+    },
+    {
+        "object": "cell phone",
+        "pokemon": "Raichu",
+        "shiny": false,
+        "rarity": "Rare",
+        "stats": {
+            "HP": 88,
+            "Attack": 83,
+            "Defense": 97,
+            "Sp. Atk": 57,
+            "Sp. Def": 61,
+            "Speed": 40
+        },
+        "time": "2026-05-24 03:34:22"
+    },
+    {
+        "object": "cell phone",
+        "pokemon": "Porygon",
+        "shiny": false,
+        "rarity": "Epic",
+        "stats": {
+            "HP": 89,
+            "Attack": 60,
+            "Defense": 68,
+            "Sp. Atk": 91,
+            "Sp. Def": 85,
+            "Speed": 59
+        },
+        "time": "2026-05-24 03:34:25"
+    },
+    {
+        "object": "cell phone",
+        "pokemon": "Porygon",
+        "shiny": false,
+        "rarity": "Uncommon",
+        "stats": {
+            "HP": 67,
+            "Attack": 27,
+            "Defense": 51,
+            "Sp. Atk": 87,
+            "Sp. Def": 42,
+            "Speed": 74
+        },
+        "time": "2026-05-24 03:34:26"
+    },
+    {
+        "object": "cell phone",
+        "pokemon": "Pikachu",
+        "shiny": false,
+        "rarity": "Common",
+        "stats": {
+            "HP": 93,
+            "Attack": 87,
+            "Defense": 32,
+            "Sp. Atk": 41,
+            "Sp. Def": 41,
+            "Speed": 54
+        },
+        "time": "2026-05-24 03:34:30"
+    },
+    {
+        "object": "cell phone",
+        "pokemon": "Voltorb",
+        "shiny": true,
+        "rarity": "Common",
+        "stats": {
+            "HP": 100,
+            "Attack": 93,
+            "Defense": 79,
+            "Sp. Atk": 59,
+            "Sp. Def": 63,
+            "Speed": 29
+        },
+        "time": "2026-05-24 03:34:55"
+    },
+    {
+        "object": "cell phone",
+        "pokemon": "Charizard",
+        "shiny": true,
+        "rarity": "Epic",
+        "stats": {
+            "HP": 100,
+            "Attack": 93,
+            "Defense": 79,
+            "Sp. Atk": 59,
+            "Sp. Def": 63,
+            "Speed": 29
+        },
+        "time": "2026-05-24 03:34:56"
+    },
+    {
+        "object": "cup",
+        "pokemon": "Golduck",
+        "shiny": false,
+        "rarity": "Common",
+        "stats": {
+            "HP": 55,
+            "Attack": 26,
+            "Defense": 80,
+            "Sp. Atk": 46,
+            "Sp. Def": 93,
+            "Speed": 26
+        },
+        "time": "2026-05-24 12:38:27"
+    },
+    {
+        "object": "banana",
+        "pokemon": "Exeggcute",
+        "shiny": false,
+        "rarity": "Common",
+        "stats": {
+            "HP": 30,
+            "Attack": 31,
+            "Defense": 87,
+            "Sp. Atk": 63,
+            "Sp. Def": 53,
+            "Speed": 34
+        },
+        "time": "2026-05-24 12:44:10"
+    },
+    {
+        "object": "spoon",
+        "pokemon": "Alakazam",
+        "shiny": false,
+        "rarity": "Uncommon",
+        "stats": {
+            "HP": 96,
+            "Attack": 56,
+            "Defense": 40,
+            "Sp. Atk": 25,
+            "Sp. Def": 40,
+            "Speed": 97
+        },
+        "time": "2026-05-25 17:28:41"
+    },
+    {
+        "object": "bowl",
+        "pokemon": "Cloyster",
+        "shiny": false,
+        "rarity": "Uncommon",
+        "stats": {
+            "HP": 95,
+            "Attack": 65,
+            "Defense": 96,
+            "Sp. Atk": 34,
+            "Sp. Def": 33,
+            "Speed": 85
+        },
+        "time": "2026-05-25 17:29:06"
+    }
+]
